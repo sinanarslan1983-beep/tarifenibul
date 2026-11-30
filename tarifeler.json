@@ -1,5 +1,5 @@
 {
-  "guncelleme": "29.11.2026 11:08",
+  "guncelleme": "30.11.2026 12:30",
   "toplam_tarife": 127,
   "kaynaklar": [
     "https://www.vodafone.com.tr/numara-tasima-yeni-hat/tarifeler/new/postpaid/ALL",
@@ -9,7 +9,7 @@
   "tarifeler": [
     {
       "operator": "Vodafone",
-      "isim": "Kasım Ozel 5G Plus 5GB Tarifesi",
+      "isim": "Sınırlı Süreli 5G Plus 5GB Tarifesi",
       "fiyat": 259,
       "fiyat_mnt": 233,
       "fiyat_yeni_hat": 220,
@@ -45,7 +45,7 @@
     },
     {
       "operator": "Vodafone",
-      "isim": "Kasım Ozel 5G Plus 10GB Tarifesi",
+      "isim": "Sınırlı Süreli 5G Plus 10GB Tarifesi",
       "fiyat": 300,
       "fiyat_mnt": 270,
       "fiyat_yeni_hat": 255,
@@ -81,7 +81,7 @@
     },
     {
       "operator": "Vodafone",
-      "isim": "Kasım Ozel 5G Plus 20GB Tarifesi",
+      "isim": "Sınırlı Süreli 5G Plus 20GB Tarifesi",
       "fiyat": 380,
       "fiyat_mnt": 342,
       "fiyat_yeni_hat": 323,
@@ -117,7 +117,7 @@
     },
     {
       "operator": "Vodafone",
-      "isim": "Kasım Ozel 5G Plus 30GB Tarifesi",
+      "isim": "Sınırlı Süreli 5G Plus 30GB Tarifesi",
       "fiyat": 450,
       "fiyat_mnt": 405,
       "fiyat_yeni_hat": 382,
@@ -153,7 +153,7 @@
     },
     {
       "operator": "Vodafone",
-      "isim": "Kasım Ozel 5G Plus 40GB Tarifesi",
+      "isim": "Sınırlı Süreli 5G Plus 40GB Tarifesi",
       "fiyat": 522,
       "fiyat_mnt": 470,
       "fiyat_yeni_hat": 444,
@@ -189,7 +189,7 @@
     },
     {
       "operator": "Vodafone",
-      "isim": "Kasım Ozel 5G Plus 60GB Tarifesi",
+      "isim": "Sınırlı Süreli 5G Plus 60GB Tarifesi",
       "fiyat": 678,
       "fiyat_mnt": 610,
       "fiyat_yeni_hat": 576,
@@ -225,7 +225,7 @@
     },
     {
       "operator": "Vodafone",
-      "isim": "Kasım Ozel 5G Plus 80GB Tarifesi",
+      "isim": "Sınırlı Süreli 5G Plus 80GB Tarifesi",
       "fiyat": 780,
       "fiyat_mnt": 702,
       "fiyat_yeni_hat": 663,
