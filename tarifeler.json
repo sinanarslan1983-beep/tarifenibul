@@ -1,6 +1,6 @@
 {
-  "guncelleme": "07.12.2026 12:17",
-  "toplam_tarife": 125,
+  "guncelleme": "09.12.2026 15:39",
+  "toplam_tarife": 126,
   "kaynaklar": [
     "https://www.vodafone.com.tr/numara-tasima-yeni-hat/tarifeler/new/postpaid/ALL",
     "https://www.turkcell.com.tr/paket-ve-tarifeler/faturali-hat",
@@ -1395,24 +1395,6 @@
     },
     {
       "operator": "Turkcell",
-      "isim": "5G+ Yayıncı",
-      "fiyat": 500,
-      "fiyat_mnt": 450,
-      "fiyat_yeni_hat": 425,
-      "internet": "5\n\nGB",
-      "dk": "1000",
-      "sms": "250",
-      "yas_grubu": "Herkes",
-      "kategori": "Standart",
-      "yurtdisi": "0dk",
-      "populer": true,
-      "avantajlar": [
-        "TV+"
-      ],
-      "taahhut": 12
-    },
-    {
-      "operator": "Turkcell",
       "isim": "Superbox Ek 100 GB",
       "fiyat": 500,
       "fiyat_mnt": 450,
@@ -1436,6 +1418,24 @@
       "fiyat_mnt": 450,
       "fiyat_yeni_hat": 425,
       "internet": "100\n\nGB",
+      "dk": "1000",
+      "sms": "250",
+      "yas_grubu": "Herkes",
+      "kategori": "Standart",
+      "yurtdisi": "0dk",
+      "populer": true,
+      "avantajlar": [
+        "TV+"
+      ],
+      "taahhut": 12
+    },
+    {
+      "operator": "Turkcell",
+      "isim": "5G+ Yayıncı",
+      "fiyat": 500,
+      "fiyat_mnt": 450,
+      "fiyat_yeni_hat": 425,
+      "internet": "5\n\nGB",
       "dk": "1000",
       "sms": "250",
       "yas_grubu": "Herkes",
@@ -1845,7 +1845,25 @@
     },
     {
       "operator": "Turkcell",
-      "isim": "Oyna İzle Paketi",
+      "isim": "PUBGM 5 GB",
+      "fiyat": 160,
+      "fiyat_mnt": 144,
+      "fiyat_yeni_hat": 136,
+      "internet": "5 GB",
+      "dk": "1000",
+      "sms": "250",
+      "yas_grubu": "Herkes",
+      "kategori": "Standart",
+      "yurtdisi": "0dk",
+      "populer": true,
+      "avantajlar": [
+        "TV+"
+      ],
+      "taahhut": 12
+    },
+    {
+      "operator": "Turkcell",
+      "isim": "SOSYAL MEDYA",
       "fiyat": 160,
       "fiyat_mnt": 144,
       "fiyat_yeni_hat": 136,
@@ -1863,7 +1881,7 @@
     },
     {
       "operator": "Turkcell",
-      "isim": "SOSYAL MEDYA",
+      "isim": "Oyna İzle Paketi",
       "fiyat": 160,
       "fiyat_mnt": 144,
       "fiyat_yeni_hat": 136,
