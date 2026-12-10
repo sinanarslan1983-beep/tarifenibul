@@ -1,5 +1,5 @@
 {
-  "guncelleme": "09.12.2026 15:39",
+  "guncelleme": "10.12.2026 17:24",
   "toplam_tarife": 126,
   "kaynaklar": [
     "https://www.vodafone.com.tr/numara-tasima-yeni-hat/tarifeler/new/postpaid/ALL",
@@ -16,8 +16,8 @@
       "internet": "5GB",
       "dk": "1000",
       "sms": "250",
-      "yas_grubu": "50+",
-      "kategori": "65+",
+      "yas_grubu": "Herkes",
+      "kategori": "Standart",
       "yurtdisi": "0dk",
       "populer": false,
       "avantajlar": [
@@ -261,7 +261,7 @@
     },
     {
       "operator": "Vodafone",
-      "isim": "5G Red 100GB Sınırsız Tiktok Tarifesi",
+      "isim": "5G Red 100GB Sınırsız TikTok Tarifesi",
       "fiyat": 1200,
       "fiyat_mnt": 1080,
       "fiyat_yeni_hat": 1020,
@@ -304,8 +304,8 @@
       "internet": "5GB",
       "dk": "1000",
       "sms": "250",
-      "yas_grubu": "50+",
-      "kategori": "65+",
+      "yas_grubu": "Herkes",
+      "kategori": "Standart",
       "yurtdisi": "0dk",
       "populer": false,
       "avantajlar": [
